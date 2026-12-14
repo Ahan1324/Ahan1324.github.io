@@ -1,0 +1,822 @@
+{
+ "Kaer Morhen": {
+  "file": "kaer-morhen.jpg",
+  "title": "Kaer Morhen (quest)",
+  "how": "pageimage"
+ },
+ "Lilac and Gooseberries": {
+  "file": "lilac-and-gooseberries.jpg",
+  "title": "Lilac and Gooseberries",
+  "how": "pageimage"
+ },
+ "The Beast of White Orchard": {
+  "file": "the-beast-of-white-orchard.jpg",
+  "title": "The Beast of White Orchard",
+  "how": "pageimage"
+ },
+ "The Incident at White Orchard": {
+  "file": "the-incident-at-white-orchard.jpg",
+  "title": "The Incident at White Orchard",
+  "how": "pageimage"
+ },
+ "Imperial Audience": {
+  "file": "imperial-audience.jpg",
+  "title": "Imperial Audience",
+  "how": "pageimage"
+ },
+ "The Nilfgaardian Connection": {
+  "file": "the-nilfgaardian-connection.jpg",
+  "title": "The Nilfgaardian Connection",
+  "how": "pageimage"
+ },
+ "Bloody Baron": {
+  "file": "bloody-baron.jpg",
+  "title": "Bloody Baron (quest)",
+  "how": "pageimage"
+ },
+ "Ciri: The King of the Wolves": {
+  "file": "ciri-the-king-of-the-wolves.jpg",
+  "title": "Ciri's Story: The King of the Wolves",
+  "how": "search:pageimage"
+ },
+ "Family Matters": {
+  "file": "family-matters.jpg",
+  "title": "Family Matters",
+  "how": "pageimage"
+ },
+ "A Princess in Distress": {
+  "file": "a-princess-in-distress.jpg",
+  "title": "A Princess in Distress",
+  "how": "pageimage"
+ },
+ "Ciri: The Race": {
+  "file": "ciri-the-race.jpg",
+  "title": "Ciri's Story: The Race",
+  "how": "search:pageimage"
+ },
+ "Ciri: Out of the Shadows": {
+  "file": "ciri-out-of-the-shadows.jpg",
+  "title": "Ciri's Story: Out of the Shadows",
+  "how": "search:pageimage"
+ },
+ "Hunting a Witch": {
+  "file": "hunting-a-witch.jpg",
+  "title": "Hunting a Witch",
+  "how": "pageimage"
+ },
+ "Wandering in the Dark": {
+  "file": "wandering-in-the-dark.jpg",
+  "title": "Wandering in the Dark",
+  "how": "pageimage"
+ },
+ "Ladies of the Wood": {
+  "file": "ladies-of-the-wood.jpg",
+  "title": "Ladies of the Wood",
+  "how": "pageimage"
+ },
+ "The Whispering Hillock": {
+  "file": "the-whispering-hillock.jpg",
+  "title": "The Whispering Hillock",
+  "how": "pageimage"
+ },
+ "Ciri: Fleeing the Bog": {
+  "file": "ciri-fleeing-the-bog.jpg",
+  "title": "Ciri's Story: Fleeing the Bog",
+  "how": "search:pageimage"
+ },
+ "Pyres of Novigrad": {
+  "file": "pyres-of-novigrad.jpg",
+  "title": "Pyres of Novigrad",
+  "how": "pageimage"
+ },
+ "Novigrad Dreaming": {
+  "file": "novigrad-dreaming.jpg",
+  "title": "Novigrad Dreaming",
+  "how": "pageimage"
+ },
+ "Broken Flowers": {
+  "file": "broken-flowers.jpg",
+  "title": "Broken Flowers",
+  "how": "pageimage"
+ },
+ "Get Junior": {
+  "file": "get-junior.jpg",
+  "title": "Get Junior",
+  "how": "pageimage"
+ },
+ "Ciri: Visiting Junior": {
+  "file": "ciri-visiting-junior.jpg",
+  "title": "Ciri's Story: Visiting Junior",
+  "how": "search:pageimage"
+ },
+ "Count Reuven's Treasure": {
+  "file": "count-reuven-s-treasure.jpg",
+  "title": "Count Reuven's Treasure",
+  "how": "pageimage"
+ },
+ "A Favor for Radovid": {
+  "file": "a-favor-for-radovid.jpg",
+  "title": "A Favor for Radovid",
+  "how": "pageimage"
+ },
+ "The Play's the Thing": {
+  "file": "the-play-s-the-thing.jpg",
+  "title": "The Play's the Thing",
+  "how": "pageimage"
+ },
+ "A Poet Under Pressure": {
+  "file": "a-poet-under-pressure.jpg",
+  "title": "A Poet Under Pressure",
+  "how": "pageimage"
+ },
+ "Ciri: Breakneck Speed": {
+  "file": "ciri-breakneck-speed.jpg",
+  "title": "Ciri's Story: Breakneck Speed",
+  "how": "search:pageimage"
+ },
+ "Destination: Skellige": {
+  "file": "destination-skellige.jpg",
+  "title": "Destination: Skellige",
+  "how": "pageimage"
+ },
+ "The King is Dead": {
+  "file": "the-king-is-dead.jpg",
+  "title": "The King is Dead – Long Live the King",
+  "how": "pageimage"
+ },
+ "Echoes of the Past": {
+  "file": "echoes-of-the-past.jpg",
+  "title": "Echoes of the Past",
+  "how": "pageimage"
+ },
+ "Missing Persons": {
+  "file": "missing-persons.jpg",
+  "title": "Missing Persons",
+  "how": "pageimage"
+ },
+ "Nameless": {
+  "file": "nameless.jpg",
+  "title": "Nameless",
+  "how": "pageimage"
+ },
+ "Ciri: The Calm Before the Storm": {
+  "file": "ciri-the-calm-before-the-storm.jpg",
+  "title": "The Calm Before the Storm",
+  "how": "search:pageimage"
+ },
+ "A Mysterious Passenger": {
+  "file": "a-mysterious-passenger.jpg",
+  "title": "A Mysterious Passenger",
+  "how": "pageimage"
+ },
+ "Ugly Baby": {
+  "file": "ugly-baby.jpg",
+  "title": "Ugly Baby",
+  "how": "pageimage"
+ },
+ "Disturbance": {
+  "file": "disturbance.jpg",
+  "title": "Disturbance",
+  "how": "pageimage"
+ },
+ "To Bait a Forktail": {
+  "file": "to-bait-a-forktail.jpg",
+  "title": "To Bait a Forktail...",
+  "how": "search:pageimage"
+ },
+ "The Final Trial": {
+  "file": "the-final-trial.jpg",
+  "title": "The Final Trial",
+  "how": "pageimage"
+ },
+ "No Place Like Home": {
+  "file": "no-place-like-home.jpg",
+  "title": "No Place Like Home",
+  "how": "pageimage"
+ },
+ "Va Fail, Elaine": {
+  "file": "va-fail-elaine.jpg",
+  "title": "Va Fail, Elaine",
+  "how": "pageimage"
+ },
+ "Brothers in Arms (combined)": {
+  "file": "brothers-in-arms-combined.jpg",
+  "title": "Brothers In Arms: Velen",
+  "how": "pageimage"
+ },
+ "The Isle of Mists": {
+  "file": "the-isle-of-mists.jpg",
+  "title": "The Isle of Mists (quest)",
+  "how": "pageimage"
+ },
+ "The Battle of Kaer Morhen": {
+  "file": "the-battle-of-kaer-morhen.jpg",
+  "title": "The Battle of Kaer Morhen",
+  "how": "pageimage"
+ },
+ "Blood on the Battlefield": {
+  "file": "blood-on-the-battlefield.jpg",
+  "title": "Blood on the Battlefield",
+  "how": "pageimage"
+ },
+ "Bald Mountain": {
+  "file": "bald-mountain.jpg",
+  "title": "Bald Mountain (quest)",
+  "how": "pageimage"
+ },
+ "Final Preparations": {
+  "file": "final-preparations.jpg",
+  "title": "Final Preparations",
+  "how": "pageimage"
+ },
+ "Blindingly Obvious": {
+  "file": "blindingly-obvious.jpg",
+  "title": "Blindingly Obvious",
+  "how": "pageimage"
+ },
+ "The Great Escape": {
+  "file": "the-great-escape.jpg",
+  "title": "The Great Escape",
+  "how": "pageimage"
+ },
+ "Payback": {
+  "file": "payback.jpg",
+  "title": "Payback",
+  "how": "pageimage"
+ },
+ "Through Time and Space": {
+  "file": "through-time-and-space.jpg",
+  "title": "Through Time and Space",
+  "how": "pageimage"
+ },
+ "Battle Preparations": {
+  "file": "battle-preparations.jpg",
+  "title": "Battle Preparations",
+  "how": "pageimage"
+ },
+ "The Sunstone": {
+  "file": "the-sunstone.jpg",
+  "title": "The Sunstone",
+  "how": "pageimage"
+ },
+ "Veni Vidi Vigo": {
+  "file": "veni-vidi-vigo.jpg",
+  "title": "Veni Vidi Vigo",
+  "how": "pageimage"
+ },
+ "Child of the Elder Blood": {
+  "file": "child-of-the-elder-blood.jpg",
+  "title": "Child of the Elder Blood",
+  "how": "pageimage"
+ },
+ "Skjall's Grave": {
+  "file": "skjall-s-grave.jpg",
+  "title": "Skjall's Grave",
+  "how": "pageimage"
+ },
+ "On Thin Ice": {
+  "file": "on-thin-ice.jpg",
+  "title": "On Thin Ice",
+  "how": "pageimage"
+ },
+ "Tedd Deireadh": {
+  "file": "tedd-deireadh.jpg",
+  "title": "Tedd Deireadh, The Final Age",
+  "how": "pageimage"
+ },
+ "Something Ends, Something Begins": {
+  "file": "something-ends-something-begins.jpg",
+  "title": "Something Ends, Something Begins (quest)",
+  "how": "pageimage"
+ },
+ "Evil's Soft First Touches": {
+  "file": "evil-s-soft-first-touches.jpg",
+  "title": "Evil's Soft First Touches",
+  "how": "pageimage"
+ },
+ "Dead Man's Party": {
+  "file": "dead-man-s-party.jpg",
+  "title": "Dead Man's Party",
+  "how": "pageimage"
+ },
+ "Open Sesame!": {
+  "file": "open-sesame.jpg",
+  "title": "Open Sesame! (Hearts of Stone)",
+  "how": "pageimage"
+ },
+ "Open Sesame: Witcher Seasonings": {
+  "file": "open-sesame-witcher-seasonings.jpg",
+  "title": "Open Sesame: Witcher Seasonings",
+  "how": "pageimage"
+ },
+ "Open Sesame: Breaking and Entering": {
+  "file": "open-sesame-breaking-and-entering.jpg",
+  "title": "Open Sesame: Breaking and Entering",
+  "how": "pageimage"
+ },
+ "Open Sesame: The Safecracker": {
+  "file": "open-sesame-the-safecracker.jpg",
+  "title": "Open Sesame: The Safecracker",
+  "how": "pageimage"
+ },
+ "Scenes From a Marriage": {
+  "file": "scenes-from-a-marriage.jpg",
+  "title": "Scenes From a Marriage",
+  "how": "pageimage"
+ },
+ "Whatsoever a Man Soweth...": {
+  "file": "whatsoever-a-man-soweth.jpg",
+  "title": "Whatsoever a Man Soweth...",
+  "how": "pageimage"
+ },
+ "A Midnight Clear": {
+  "file": "a-midnight-clear.jpg",
+  "title": "A Midnight Clear",
+  "how": "pageimage"
+ },
+ "Envoys, Wineboys": {
+  "file": "envoys-wineboys.jpg",
+  "title": "Envoys, Wineboys",
+  "how": "pageimage"
+ },
+ "The Beast of Toussaint": {
+  "file": "the-beast-of-toussaint.jpg",
+  "title": "The Beast of Toussaint",
+  "how": "pageimage"
+ },
+ "Blood Run": {
+  "file": "blood-run.jpg",
+  "title": "Blood Run",
+  "how": "pageimage"
+ },
+ "La Cage au Fou": {
+  "file": "la-cage-au-fou.jpg",
+  "title": "La Cage au Fou",
+  "how": "pageimage"
+ },
+ "Where Children Toil, Toys Waste Away": {
+  "file": "where-children-toil-toys-waste-away.jpg",
+  "title": "Where Children Toil, Toys Waste Away",
+  "how": "pageimage"
+ },
+ "Wine is Sacred": {
+  "file": "wine-is-sacred.jpg",
+  "title": "Wine is Sacred",
+  "how": "pageimage"
+ },
+ "The Man from Cintra": {
+  "file": "the-man-from-cintra.jpg",
+  "title": "The Man from Cintra",
+  "how": "pageimage"
+ },
+ "Capture the Castle": {
+  "file": "capture-the-castle.jpg",
+  "title": "Capture the Castle",
+  "how": "pageimage"
+ },
+ "The Night of the Long Fangs": {
+  "file": "the-night-of-the-long-fangs.jpg",
+  "title": "The Night of Long Fangs",
+  "how": "pageimage"
+ },
+ "Blood Simple": {
+  "file": "blood-simple.jpg",
+  "title": "Blood Simple",
+  "how": "pageimage"
+ },
+ "What Lies Unseen": {
+  "file": "what-lies-unseen.jpg",
+  "title": "What Lies Unseen",
+  "how": "pageimage"
+ },
+ "Beyond Hill and Dale...": {
+  "file": "beyond-hill-and-dale.jpg",
+  "title": "Beyond Hill and Dale...",
+  "how": "pageimage"
+ },
+ "Tesham Mutna": {
+  "file": "tesham-mutna.jpg",
+  "title": "Tesham Mutna",
+  "how": "pageimage"
+ },
+ "Pomp and Strange Circumstance": {
+  "file": "pomp-and-strange-circumstance.jpg",
+  "title": "Pomp and Strange Circumstance",
+  "how": "pageimage"
+ },
+ "Burlap is the New Stripe": {
+  "file": "burlap-is-the-new-stripe.jpg",
+  "title": "Burlap is the New Stripe",
+  "how": "pageimage"
+ },
+ "Be It Ever So Humble...": {
+  "file": "be-it-ever-so-humble.jpg",
+  "title": "Be It Ever So Humble...",
+  "how": "pageimage"
+ },
+ "A Matter of Life and Death": {
+  "file": "a-matter-of-life-and-death.jpg",
+  "title": "A Matter of Life and Death (The Witcher 3)",
+  "how": "pageimage"
+ },
+ "Now or Never": {
+  "file": "now-or-never.jpg",
+  "title": "Now or Never",
+  "how": "pageimage"
+ },
+ "Return to Crookback Bog": {
+  "file": "return-to-crookback-bog.jpg",
+  "title": "Return to Crookback Bog",
+  "how": "pageimage"
+ },
+ "The Last Wish": {
+  "file": "the-last-wish.jpg",
+  "title": "The Last Wish (quest)",
+  "how": "pageimage"
+ },
+ "The Lord of Undvik": {
+  "file": "the-lord-of-undvik.jpg",
+  "title": "The Lord of Undvik",
+  "how": "pageimage"
+ },
+ "Possession": {
+  "file": "possession.jpg",
+  "title": "Possession (quest)",
+  "how": "pageimage"
+ },
+ "King's Gambit": {
+  "file": "king-s-gambit.jpg",
+  "title": "King's Gambit",
+  "how": "pageimage"
+ },
+ "Coronation": {
+  "file": "coronation.jpg",
+  "title": "Coronation",
+  "how": "pageimage"
+ },
+ "Magic Lamp": {
+  "file": "magic-lamp.jpg",
+  "title": "Magic Lamp (quest)",
+  "how": "pageimage"
+ },
+ "A Towerful of Mice": {
+  "file": "a-towerful-of-mice.jpg",
+  "title": "A Towerful of Mice",
+  "how": "pageimage"
+ },
+ "A Favor for a Friend": {
+  "file": "a-favor-for-a-friend.jpg",
+  "title": "A Favor for a Friend",
+  "how": "pageimage"
+ },
+ "For the Advancement of Learning": {
+  "file": "for-the-advancement-of-learning.jpg",
+  "title": "For the Advancement of Learning",
+  "how": "pageimage"
+ },
+ "An Eye for an Eye": {
+  "file": "an-eye-for-an-eye.jpg",
+  "title": "An Eye for an Eye",
+  "how": "pageimage"
+ },
+ "Redania's Most Wanted": {
+  "file": "redania-s-most-wanted.jpg",
+  "title": "Redania's Most Wanted",
+  "how": "pageimage"
+ },
+ "A Deadly Plot": {
+  "file": "a-deadly-plot.jpg",
+  "title": "A Deadly Plot",
+  "how": "pageimage"
+ },
+ "Reason of State": {
+  "file": "reason-of-state.jpg",
+  "title": "Reason of State",
+  "how": "pageimage"
+ },
+ "Cabaret": {
+  "file": "cabaret.jpg",
+  "title": "Cabaret",
+  "how": "pageimage"
+ },
+ "Carnal Sins": {
+  "file": "carnal-sins.jpg",
+  "title": "Carnal Sins",
+  "how": "pageimage"
+ },
+ "The Gangs of Novigrad": {
+  "file": "the-gangs-of-novigrad.jpg",
+  "title": "The Gangs of Novigrad",
+  "how": "pageimage"
+ },
+ "Honor Among Thieves": {
+  "file": "honor-among-thieves.jpg",
+  "title": "Honor Among Thieves",
+  "how": "pageimage"
+ },
+ "A Feast for Crows": {
+  "file": "a-feast-for-crows.jpg",
+  "title": "A Feast for Crows",
+  "how": "pageimage"
+ },
+ "At the Mercy of Strangers": {
+  "file": "at-the-mercy-of-strangers.jpg",
+  "title": "At the Mercy of Strangers",
+  "how": "pageimage"
+ },
+ "Funeral Pyres": {
+  "file": "funeral-pyres.jpg",
+  "title": "Funeral Pyres",
+  "how": "pageimage"
+ },
+ "Bitter Harvest": {
+  "file": "bitter-harvest.jpg",
+  "title": "Bitter Harvest",
+  "how": "pageimage"
+ },
+ "Ciri's Room": {
+  "file": "ciri-s-room.jpg",
+  "title": "Ciri's Room",
+  "how": "pageimage"
+ },
+ "Lynch Mob": {
+  "file": "lynch-mob.jpg",
+  "title": "Lynch Mob",
+  "how": "pageimage"
+ },
+ "Defender of the Faith": {
+  "file": "defender-of-the-faith.jpg",
+  "title": "Defender of the Faith",
+  "how": "pageimage"
+ },
+ "Last Rites": {
+  "file": "last-rites.jpg",
+  "title": "Last Rites",
+  "how": "pageimage"
+ },
+ "A Dog's Life": {
+  "file": "a-dog-s-life.jpg",
+  "title": "A Dog's Life",
+  "how": "pageimage"
+ },
+ "Man's Best Friend": {
+  "file": "man-s-best-friend.jpg",
+  "title": "Man's Best Friend",
+  "how": "pageimage"
+ },
+ "Hazardous Goods": {
+  "file": "hazardous-goods.jpg",
+  "title": "Hazardous Goods",
+  "how": "pageimage"
+ },
+ "The Fall of the House of Reardon": {
+  "file": "the-fall-of-the-house-of-reardon.jpg",
+  "title": "The Fall of the House of Reardon",
+  "how": "pageimage"
+ },
+ "Ghosts of the Past": {
+  "file": "ghosts-of-the-past.jpg",
+  "title": "Ghosts of the Past",
+  "how": "pageimage"
+ },
+ "Wild at Heart": {
+  "file": "wild-at-heart.jpg",
+  "title": "Wild at Heart",
+  "how": "pageimage"
+ },
+ "A Greedy God": {
+  "file": "a-greedy-god.jpg",
+  "title": "A Greedy God",
+  "how": "pageimage"
+ },
+ "Forefathers' Eve": {
+  "file": "forefathers-eve.jpg",
+  "title": "Forefathers' Eve",
+  "how": "pageimage"
+ },
+ "Fools' Gold": {
+  "file": "fools-gold.jpg",
+  "title": "Fools' Gold",
+  "how": "pageimage"
+ },
+ "Harassing a Troll": {
+  "file": "harassing-a-troll.jpg",
+  "title": "Harassing a Troll",
+  "how": "pageimage"
+ },
+ "Love's Cruel Snares": {
+  "file": "love-s-cruel-snares.jpg",
+  "title": "Love's Cruel Snares",
+  "how": "pageimage"
+ },
+ "Death by Fire": {
+  "file": "death-by-fire.jpg",
+  "title": "Death By Fire",
+  "how": "search:pageimage"
+ },
+ "The Truth is in the Stars": {
+  "file": "the-truth-is-in-the-stars.jpg",
+  "title": "The Truth is in the Stars",
+  "how": "pageimage"
+ },
+ "Witcher Wannabe": {
+  "file": "witcher-wannabe.jpg",
+  "title": "Witcher Wannabe",
+  "how": "pageimage"
+ },
+ "Blood Ties": {
+  "file": "blood-ties.jpg",
+  "title": "Blood Ties",
+  "how": "pageimage"
+ },
+ "In the Eternal Fire's Shadow": {
+  "file": "in-the-eternal-fire-s-shadow.jpg",
+  "title": "In the Eternal Fire's Shadow",
+  "how": "pageimage"
+ },
+ "Where the Cat and Wolf Play...": {
+  "file": "where-the-cat-and-wolf-play.jpg",
+  "title": "Where the Cat and Wolf Play...",
+  "how": "pageimage"
+ },
+ "Stranger in a Strange Land": {
+  "file": "stranger-in-a-strange-land.jpg",
+  "title": "Stranger in a Strange Land",
+  "how": "pageimage"
+ },
+ "The Cave of Dreams": {
+  "file": "the-cave-of-dreams.jpg",
+  "title": "The Cave of Dreams",
+  "how": "pageimage"
+ },
+ "An Unpaid Debt": {
+  "file": "an-unpaid-debt.jpg",
+  "title": "An Unpaid Debt",
+  "how": "pageimage"
+ },
+ "The Nithing": {
+  "file": "the-nithing.jpg",
+  "title": "The Nithing",
+  "how": "pageimage"
+ },
+ "Abandoned Sawmill": {
+  "file": "abandoned-sawmill.jpg",
+  "title": "Abandoned Sawmill (quest)",
+  "how": "search:pageimage"
+ },
+ "A Hallowed Horn": {
+  "file": "a-hallowed-horn.jpg",
+  "title": "A Hallowed Horn",
+  "how": "pageimage"
+ },
+ "Crime and Punishment": {
+  "file": "crime-and-punishment.jpg",
+  "title": "Crime and Punishment",
+  "how": "pageimage"
+ },
+ "Worthy of Trust": {
+  "file": "worthy-of-trust.jpg",
+  "title": "Worthy of Trust",
+  "how": "pageimage"
+ },
+ "The Family Blade": {
+  "file": "the-family-blade.jpg",
+  "title": "The Family Blade",
+  "how": "pageimage"
+ },
+ "Hard Times": {
+  "file": "hard-times.jpg",
+  "title": "Hard Times",
+  "how": "pageimage"
+ },
+ "Peace Disturbed": {
+  "file": "peace-disturbed.jpg",
+  "title": "Peace Disturbed",
+  "how": "pageimage"
+ },
+ "A Bard's Beloved": {
+  "file": "a-bard-s-beloved.jpg",
+  "title": "A Bard's Beloved",
+  "how": "pageimage"
+ },
+ "Free Spirit": {
+  "file": "free-spirit.jpg",
+  "title": "Free Spirit",
+  "how": "pageimage"
+ },
+ "From a Land Far, Far Away": {
+  "file": "from-a-land-far-far-away.jpg",
+  "title": "From a Land Far, Far Away",
+  "how": "pageimage"
+ },
+ "The Sad Tale of the Grossbart Brothers": {
+  "file": "the-sad-tale-of-the-grossbart-brothers.jpg",
+  "title": "The Sad Tale of the Grossbart Brothers",
+  "how": "pageimage"
+ },
+ "Taken as a Lass": {
+  "file": "taken-as-a-lass.jpg",
+  "title": "Taken as a Lass",
+  "how": "pageimage"
+ },
+ "Practicum in Advanced Alchemy": {
+  "file": "practicum-in-advanced-alchemy.jpg",
+  "title": "Practicum in Advanced Alchemy",
+  "how": "pageimage"
+ },
+ "Shock Therapy": {
+  "file": "shock-therapy.jpg",
+  "title": "Shock Therapy",
+  "how": "pageimage"
+ },
+ "The Four Faces of Hemdall": {
+  "file": "the-four-faces-of-hemdall.jpg",
+  "title": "The Four Faces of Hemdall",
+  "how": "pageimage"
+ },
+ "In Wolf's Clothing": {
+  "file": "in-wolf-s-clothing.jpg",
+  "title": "In Wolf's Clothing",
+  "how": "pageimage"
+ },
+ "For Fame and Glory": {
+  "file": "for-fame-and-glory.jpg",
+  "title": "For Fame and Glory",
+  "how": "pageimage"
+ },
+ "The Price of Honor": {
+  "file": "the-price-of-honor.jpg",
+  "title": "The Price of Honor",
+  "how": "pageimage"
+ },
+ "Iron Maiden": {
+  "file": "iron-maiden.jpg",
+  "title": "Iron Maiden",
+  "how": "pageimage"
+ },
+ "Flesh for Sale": {
+  "file": "flesh-for-sale.jpg",
+  "title": "Flesh for Sale",
+  "how": "pageimage"
+ },
+ "Master of the Arena": {
+  "file": "master-of-the-arena.jpg",
+  "title": "Master of the Arena",
+  "how": "pageimage"
+ },
+ "The Tower Outta Nowheres": {
+  "file": "the-tower-outta-nowheres.jpg",
+  "title": "The Tower Outta Nowheres",
+  "how": "pageimage"
+ },
+ "The Path of Warriors": {
+  "file": "the-path-of-warriors.jpg",
+  "title": "The Path of Warriors",
+  "how": "pageimage"
+ },
+ "Armed Assault": {
+  "file": "armed-assault.jpg",
+  "title": "Armed Assault",
+  "how": "pageimage"
+ },
+ "Brave Fools Die Young": {
+  "file": "brave-fools-die-young.jpg",
+  "title": "Brave Fools Die Young",
+  "how": "pageimage"
+ },
+ "Farting Trolls": {
+  "file": "farting-trolls.jpg",
+  "title": "Farting Trolls",
+  "how": "pageimage"
+ },
+ "Call of the Wild": {
+  "file": "call-of-the-wild.jpg",
+  "title": "Call of the Wild",
+  "how": "pageimage"
+ },
+ "Finders Keepers": {
+  "file": "finders-keepers.jpg",
+  "title": "Finders Keepers (The Witcher 3)",
+  "how": "pageimage"
+ },
+ "Woe is Me": {
+  "file": "woe-is-me.jpg",
+  "title": "Woe is Me",
+  "how": "pageimage"
+ },
+ "Never Trust Children II": {
+  "file": "never-trust-children-ii.jpg",
+  "title": "Never Trust Children",
+  "how": "pageimage"
+ },
+ "Yustianna Disturbed": {
+  "file": "yustianna-disturbed.jpg",
+  "title": "Yustianna Disturbed",
+  "how": "pageimage"
+ },
+ "In the Heart of the Woods": {
+  "file": "in-the-heart-of-the-woods.jpg",
+  "title": "In the Heart of the Woods",
+  "how": "pageimage"
+ }
+}
